@@ -1,0 +1,14 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = True
+CompressedDataSize = 124247
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = -172.96999990940094 -71.312998831272125 -221.5
+CenterOfRotation = 0 0 0
+ElementSpacing = 0.70300000905990601 0.70300000905990601 1.25
+DimSize = 442 273 209
+AnatomicalOrientation = ???
+ElementType = MET_UCHAR
+ElementDataFile = pat011_centerline.zraw

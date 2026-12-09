@@ -1,0 +1,14 @@
+ObjectType = Image
+NDims = 3
+BinaryData = True
+BinaryDataByteOrderMSB = False
+CompressedData = True
+CompressedDataSize = 72323
+TransformMatrix = 1 0 0 0 1 0 0 0 1
+Offset = -146.2000006389618 -226.14000188827515 6.4000000000000057
+CenterOfRotation = 0 0 0
+AnatomicalOrientation = RAI
+ElementSpacing = 0.75999999046325684 0.75999999046325684 0.5
+DimSize = 324 197 358
+ElementType = MET_UCHAR
+ElementDataFile = pat016_airways.zraw
